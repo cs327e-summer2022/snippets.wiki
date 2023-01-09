@@ -1,5 +1,5 @@
 # Retrieving your coupon
-1. Retrieve your GCP coupon from this retrieval [link](https://gcp.secure.force.com/GCPEDU?cid=6hqYmzlvloHMQG9eG3WrsrZ%2FePgkgaNk49tswbI9tKDXtnUg50whLqjTGOG%2FaG0s/).
+1. Retrieve your GCP coupon from this retrieval link (TBD).
 2. After requesting your coupon, you will receive an email asking you to verify your information; upon verification, you will receive your coupon code by email.
 
 # Activating your coupon
