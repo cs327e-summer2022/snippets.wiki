@@ -13,8 +13,9 @@ The project partners should use one coupon first, and later the other coupon.
 4. Copy and paste your coupon code into the form and click Accept and Continue. This will activate the coupon and a billing account named Billing Account for Education will be created.
 
 # Linking your GCP Project to the 'Billing Account for Education'
-5. Click on the billing menu
-6. Look for My Projects on the Billing dashboard
-7. Locate your GCP project and click on the three dots next to it.
+**Note**: These steps may not be necessary since we are using coupon credits.
+5. Click on the Billing menu via the navigation menu (three bars) on the top-left corner.
+6. Look for 'My Projects' on the Billing dashboard.
+7. Locate your GCP project and click on the three dots to the left of it.
 8. Select 'Change billing' and choose 'Billing Account for Education' from the dropdown, and click on SET ACCOUNT.
 
