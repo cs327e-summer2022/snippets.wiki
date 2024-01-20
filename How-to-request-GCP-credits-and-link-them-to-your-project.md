@@ -1,10 +1,10 @@
 # Retrieving your coupon
-1. Retrieve your GCP coupon from this retrieval link (TBD). Here, use your UTEXAS.EDU account.
+1. Retrieve your GCP coupon from this retrieval link (TBD). Here, enter your UTEXAS.EDU account.
 
-2. After requesting your coupon, you will receive an email asking you to verify your information; upon verification, you will receive your coupon code by email.
+2. After requesting your coupon, you will receive an email at the UT account asking you to verify your information; upon verification, you will receive your coupon code by email.
 
 # Activating your coupon
-NOTE: BEFORE MOVING AHEAD, CHECK THAT YOU ARE LOGGED IN TO YOUR GMAIL ACCOUNT AND NOT THE UTEXAS.EDU ACCOUNT WHEN ACTIVATING THE COUPON CODE.
+NOTE: BEFORE MOVING AHEAD, CHECK THAT YOU ARE LOGGED IN TO **YOUR GMAIL ACCOUNT** AND NOT THE UTEXAS.EDU ACCOUNT WHEN ACTIVATING THE COUPON CODE.
 THE UTEXAS.EDU ACCOUNT IS TO BE USED ONLY FOR RETRIEVING THE COUPON CODE, BUT THE ACTIVATION OF THE COUPON MUST BE DONE ON THE GMAIL ACCOUNT. IF THERE ARE ANY QUESTIONS REGARDING THIS, PLEASE POST A QUESTION ON PIAZZA OR HAVE A CONVERSATION WITH THE INSTRUCTORS.
 The project partners should use one coupon first, and later the other coupon.
 
