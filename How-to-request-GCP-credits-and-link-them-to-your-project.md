@@ -1,5 +1,5 @@
 # Retrieving your coupon
-1. Retrieve your GCP coupon from this retrieval link (TBD). Here, enter your UTEXAS.EDU account.
+1. Retrieve your GCP coupon from this retrieval link [here] (https://vector.my.salesforce-sites.com/GCPEDU?cid=pWwKNQhKcW5lxvJc6k1bA8YCVyh8kvenUsP3P%2BA9dTUzd%2BujWk4j4dsVXayfX8xM/). Here, enter your UTEXAS.EDU account.
 
 2. After requesting your coupon, you will receive an email at the UT account asking you to verify your information; upon verification, you will receive your coupon code by email.
 
