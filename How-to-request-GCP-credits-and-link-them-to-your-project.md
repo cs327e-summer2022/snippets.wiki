@@ -1,12 +1,12 @@
 # Retrieving your coupon
-1. Retrieve your GCP coupon from this retrieval link [here](https://vector.my.salesforce-sites.com/GCPEDU?cid=pWwKNQhKcW5lxvJc6k1bA8YCVyh8kvenUsP3P%2BA9dTUzd%2BujWk4j4dsVXayfX8xM/). Here, enter your UTEXAS.EDU account.
+1. Retrieve your GCP coupon from this retrieval link [here](TBD). Here, enter your UTEXAS.EDU account.
+**The project partners should use one coupon first, and the other coupon later in the semester.**
 
-2. After requesting your coupon, you will receive an email at the UT account asking you to verify your information; upon verification, you will receive your coupon code by email.
+2. After requesting your coupon, you will receive an email at that UT account asking you to verify your information; upon verification, you will receive your coupon code by email.
 
 # Activating your coupon
 NOTE: BEFORE MOVING AHEAD, CHECK THAT YOU ARE LOGGED IN TO **YOUR GMAIL ACCOUNT** AND NOT THE UTEXAS.EDU ACCOUNT WHEN ACTIVATING THE COUPON CODE.
 THE UTEXAS.EDU ACCOUNT IS TO BE USED ONLY FOR RETRIEVING THE COUPON CODE, BUT THE ACTIVATION OF THE COUPON MUST BE DONE ON THE GMAIL ACCOUNT. IF THERE ARE ANY QUESTIONS REGARDING THIS, PLEASE POST A QUESTION ON ED DISCUSSION OR HAVE A CONVERSATION WITH THE INSTRUCTORS.
-**The project partners should use one coupon first, and the other coupon later in the semester.**
 
 3. Once you receive your coupon code, log out of your UTEXAS.EDU account (see NOTE above) and log in to your gmail account before activating your coupon. Click [here](https://console.cloud.google.com/education) to activate your coupon.
 
