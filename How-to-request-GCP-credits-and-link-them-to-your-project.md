@@ -13,7 +13,7 @@ THE UTEXAS.EDU ACCOUNT IS TO BE USED ONLY FOR RETRIEVING THE COUPON CODE, BUT TH
 4. Copy and paste your coupon code into the form and click Accept and Continue. This will activate the coupon and a billing account named 'Billing Account for Education' will be created.
 
 # Linking your GCP Project to the 'Billing Account for Education'
-**Note**: The following steps may not be necessary since we are using coupon credits.
+**Note**: The following steps are no longer necessary since we are using coupon credits.
 
 5. Click on the Billing menu via the navigation menu (the three bars) on the top-left corner of the UI.
 
