@@ -1,5 +1,5 @@
 # Retrieving your coupon
-1. Request your GCP coupon from this retrieval link [here](). Once there, enter your UTEXAS.EDU account.
+1. Request your GCP coupon from this retrieval link [here](https://vector.my.salesforce-sites.com/GCPEDU?cid=26g5YmOcOBCit6cjjH37H94XFMn1wBgmXk9r41fg2dB0frKjUMgOlxEuGG%2BBQ344/). Once there, enter your UTEXAS.EDU account.
 **The project partners should use one coupon first, and the other coupon later in the semester.**
 
 2. After requesting your coupon, you will receive an email at that UT account asking you to verify your information; upon verification, you will receive your coupon code by email.
@@ -13,7 +13,7 @@ THE UTEXAS.EDU ACCOUNT IS TO BE USED ONLY FOR RETRIEVING THE COUPON CODE, BUT TH
 4. Copy and paste your coupon code into the form and click Accept and Continue. This will activate the coupon and a billing account named 'Billing Account for Education' will be created.
 
 # Linking your GCP Project to the 'Billing Account for Education'
-**Note**: The following steps are no longer necessary since we are using coupon credits.
+**Note**: The following steps are NO longer necessary since we are using coupon credits.
 
 5. Click on the Billing menu via the navigation menu (the three bars) on the top-left corner of the UI.
 
