@@ -1,5 +1,5 @@
 # Retrieving your coupon
-1. Request your GCP coupon from this retrieval link [here](https://vector.my.salesforce-sites.com/GCPEDU?cid=26g5YmOcOBCit6cjjH37H94XFMn1wBgmXk9r41fg2dB0frKjUMgOlxEuGG%2BBQ344/). Once there, enter your UTEXAS.EDU account.
+1. Request your GCP coupon from this retrieval link [here](TBD). Once there, enter your UTEXAS.EDU account.
 **The project partners should use one coupon first, and the other coupon later in the semester.**
 
 2. After requesting your coupon, you will receive an email at that UT account asking you to verify your information; upon verification, you will receive your coupon code by email.
