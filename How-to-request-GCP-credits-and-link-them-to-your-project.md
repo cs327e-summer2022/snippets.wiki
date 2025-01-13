@@ -8,7 +8,7 @@
 NOTE: BEFORE MOVING AHEAD, CHECK THAT YOU ARE LOGGED IN TO **YOUR GMAIL ACCOUNT** AND NOT THE UTEXAS.EDU ACCOUNT WHEN ACTIVATING THE COUPON CODE.
 THE UTEXAS.EDU ACCOUNT IS TO BE USED ONLY FOR RETRIEVING THE COUPON CODE, BUT THE ACTIVATION OF THE COUPON MUST BE DONE ON THE GMAIL ACCOUNT. IF THERE ARE ANY QUESTIONS REGARDING THIS, PLEASE POST A QUESTION ON ED DISCUSSION OR HAVE A CONVERSATION WITH THE INSTRUCTORS.
 
-3. Once you receive your coupon code, log out of your UTEXAS.EDU account (see NOTE above) and log in to your gmail account before activating your coupon. Click [here](https://console.cloud.google.com/education) to activate your coupon.
+3. Once you receive your coupon code, log out of your UTEXAS.EDU account (see NOTE above) and log in to your gmail account before activating your coupon. Click [here]() to activate your coupon.
 
 4. Copy and paste your coupon code into the form and click Accept and Continue. This will activate the coupon and a billing account named 'Billing Account for Education' will be created.
 
