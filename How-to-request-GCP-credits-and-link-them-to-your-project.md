@@ -1,14 +1,14 @@
 # Retrieving your coupon
-1. Request your GCP coupon from this retrieval link [here](). Once there, enter your UTEXAS.EDU account.
+1. Request your GCP coupon from this retrieval link [here](https://gcp.secure.force.com/GCPEDU?cid=zwzmYM8Bmsk2JvTMf%2BS01V9ayfyFGq3HtdUO4BUocvUi4PZ4HsAnt64YlCUl2dMx/). Once there, enter your UTEXAS.EDU account.
 **The project partners should use one coupon first, and the other coupon later in the semester.**
 
 2. After requesting your coupon, you will receive an email at that UT account asking you to verify your information; upon verification, you will receive your coupon code by email.
 
 # Activating your coupon
-NOTE: BEFORE MOVING AHEAD, CHECK THAT YOU ARE LOGGED IN TO **YOUR GMAIL ACCOUNT** AND NOT THE UTEXAS.EDU ACCOUNT WHEN ACTIVATING THE COUPON CODE.
-THE UTEXAS.EDU ACCOUNT IS TO BE USED ONLY FOR RETRIEVING THE COUPON CODE, BUT THE ACTIVATION OF THE COUPON MUST BE DONE ON THE GMAIL ACCOUNT. IF THERE ARE ANY QUESTIONS REGARDING THIS, PLEASE POST A QUESTION ON ED DISCUSSION OR HAVE A CONVERSATION WITH THE INSTRUCTORS.
+NOTE: BEFORE MOVING AHEAD, CHECK THAT YOU ARE LOGGED IN TO **YOUR GMAIL ACCOUNT but not the one they give us for UT** (ALSO NOT THE UTEXAS.EDU ACCOUNT) WHEN ACTIVATING THE COUPON CODE.
+THE UTEXAS.EDU ACCOUNT IS TO BE USED ONLY FOR RECEIVING THE COUPON CODE, BUT THE ACTIVATION OF THE COUPON MUST BE DONE WHILE ON THE GMAIL ACCOUNT. IF THERE ARE ANY QUESTIONS REGARDING THIS, PLEASE POST A QUESTION ON ED DISCUSSION OR HAVE A CONVERSATION WITH THE INSTRUCTORS.
 
-3. Once you receive your coupon code, log out of your UTEXAS.EDU account (see NOTE above) and log in to your gmail account before activating your coupon. Click [here]() to activate your coupon.
+3. Once you receive your coupon code, log out of your UTEXAS.EDU account (see NOTE above) and log in to your gmail account before activating your coupon. Click [here](https://console.cloud.google.com/education) to activate your coupon.
 
 4. Copy and paste your coupon code into the form and click Accept and Continue. This will activate the coupon and a billing account named 'Billing Account for Education' will be created.
 
